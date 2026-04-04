@@ -8,7 +8,7 @@ function Projects() {
       title: 'Video conference app',
       description: 'A full-stack video conferencing solution with React, Node.js, and MongoDB',
       tech: ['React', 'Node.js', 'MongoDB', 'Express'],
-      link: '#',
+      link: 'https://videoappfrontend-xi.vercel.app/',
       bgGradient: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)'
     },
     {
