@@ -11,16 +11,11 @@ function App() {
 
   const renderSection = () => {
     switch (activeSection) {
-      case 'home':
-        return <Home />;
-      case 'about':
-        return <About />;
-      case 'projects':
-        return <Projects />;
-      case 'contact':
-        return <Contact />;
-      default:
-        return <Home />;
+      case 'home': return <Home />;
+      case 'about': return <About />;
+      case 'projects': return <Projects />;
+      case 'contact': return <Contact />;
+      default: return <Home />;
     }
   };
 
@@ -31,12 +26,14 @@ function App() {
         {renderSection()}
       </main>
       <footer className="footer">
-        <p>&copy; 2026sonam kumari. All rights reserved.</p>
-        <div className="text-center md:text-right">
-            <a href="mailto:kumarisonam24129@gmail.com" >
-              kumarisonam24129@gmail.com
-            </a>
-          </div>
+        <p>
+          Made with <span style={{ color: '#ec4899' }}>♥</span> by{' '}
+          <strong style={{ background: 'linear-gradient(135deg,#7c3aed,#06b6d4)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>
+            Sonam Kumari
+          </strong>
+          {' '}· © 2026. All rights reserved.
+        </p>
+        <a href="mailto:kumarisonam24129@gmail.com">kumarisonam24129@gmail.com</a>
       </footer>
     </div>
   );
